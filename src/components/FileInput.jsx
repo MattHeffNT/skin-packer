@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import Skinview3d from 'react-skinview3d';
+import { ReactSkinview3d as Skinview3d } from 'react-skinview3d';
 import '../styles/styles.css';
 import { Col } from 'react-bootstrap';
 
